@@ -13,8 +13,6 @@ Select a sector below to begin your briefing:
     *Get deployed and protected in under 60 seconds.*
 * **[🛠️ Technical FAQ](./FAQ)**
     *Deep dives into the Phantom Workspace, Turing Protocol, and Zero-Cloud Architecture.*
-* **[🔬 Feature Gallery](./Features)** (Coming Soon)
-    *Detailed breakdown of interception modes and telemetry HUD.*
 
 ---
 
